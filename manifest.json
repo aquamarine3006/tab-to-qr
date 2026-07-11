@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Tab to QR",
+  "version": "1.0",
+  "description": "Turn the current tab's URL into a QR code instantly.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab"]
+}
