@@ -1,20 +1,28 @@
 # Tab to QR
 
-Click the icon, get a QR code for whatever page you're on. That's it.
+A browser extension that converts the current tab's URL into a QR code.
 
-Handy for sending a link to your phone without texting it to yourself.
+## Status
 
-## Install it
+Functional.
 
-1. Open `chrome://extensions`
-2. Turn on **Developer mode** (top right)
-3. Click **Load unpacked**
-4. Pick this folder
+## Requirements
 
-## How it works
+- Browser supporting Manifest V3 extensions (e.g., Chrome, Chromium).
 
-It grabs the current tab's URL and asks [goqr.me](https://goqr.me/api/) to turn it into a QR image. Needs internet since the QR code isn't generated locally.
+## Installation
 
-## Heads up
+1. Clone this repository.
+2. Open your browser's extensions page (e.g., `chrome://extensions/`).
+3. Enable "Developer mode".
+4. Click "Load unpacked" and select the repository directory.
 
-The URL you're viewing gets sent to goqr.me to make the QR code. Nothing else is collected or stored.
+## Run
+
+Click the extension icon in the browser toolbar to display the QR code for the active tab.
+
+## Layout
+
+- `manifest.json`: extension configuration
+- `popup.html`: extension popup interface
+- `popup.js`: script for URL retrieval and QR generation
